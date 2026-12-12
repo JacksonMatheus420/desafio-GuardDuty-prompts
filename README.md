@@ -65,4 +65,4 @@ Determinar se a atividade detectada representa uma ameaça real ou apenas uma te
 
 ## Autor
 
-Seu Nome
+Jackson Matheus
